@@ -1,0 +1,65 @@
+{
+  "pod_version": "4.0",
+  "instrument": "BCH_USD",
+  "granularity": "M1",
+  "chunk_start": "2026-12-01",
+  "chunk_end": "2026-12-31",
+  "parquet_file": "OANDA_BCHUSD_Bitcoin-Cash_1_2026-12-01_to_2026-12-31.parquet",
+  "data_file": "OANDA_BCHUSD_Bitcoin-Cash_1_2026-12-01_to_2026-12-31.parquet",
+  "row_count": 963,
+  "first_candle": {
+    "time": 1796083200,
+    "Time": "2026-12-01T00:00:00.000000000Z",
+    "open": 212.75,
+    "high": 212.8,
+    "low": 212.3,
+    "close": 212.3,
+    "volume": 16
+  },
+  "last_candle": {
+    "time": 1796141940,
+    "Time": "2026-12-01T16:19:00.000000000Z",
+    "open": 217.45,
+    "high": 217.6,
+    "low": 217.4,
+    "close": 217.5,
+    "volume": 12
+  },
+  "csv_file": "OANDA_BCHUSD_Bitcoin-Cash_1_2026-12-01_to_2026-12-31.parquet",
+  "csv_row_count": 963,
+  "csv_first_candle": {
+    "time": 1796083200,
+    "Time": "2026-12-01T00:00:00.000000000Z",
+    "open": 212.75,
+    "high": 212.8,
+    "low": 212.3,
+    "close": 212.3,
+    "volume": 16
+  },
+  "csv_last_candle": {
+    "time": 1796141940,
+    "Time": "2026-12-01T16:19:00.000000000Z",
+    "open": 217.45,
+    "high": 217.6,
+    "low": 217.4,
+    "close": 217.5,
+    "volume": 12
+  },
+  "status": "VERIFIED_PARTIAL",
+  "verified_at": "2026-12-01T16:20:25.000000000Z",
+  "generated_at": "2026-12-01T16:20:25.000000000Z",
+  "download_request": {
+    "total_api_blocks_in_run": 1,
+    "chunk_api_blocks": 1,
+    "chunk_permanent_errors": 0,
+    "permanent_error_details": [],
+    "all_block_outcomes": [
+      {
+        "from": "2026-12-01T00:00:00Z",
+        "to": "2026-12-01T16:20:00Z",
+        "code": 200,
+        "msg": "OK"
+      }
+    ]
+  }
+}
